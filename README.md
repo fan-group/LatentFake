@@ -27,12 +27,12 @@ This subset serves as the input for all generated datasets.
 
 ## Dataset Types
 
-### 🔹 Latent Editing Dataset
+### Latent Editing Dataset
 - For each input image, we calculate **two local basis vectors** in the diffusion latent space.  
 - **Two output images per basis vector** are generated, resulting in four edited images per original identity.  
 - These edits reveal directional semantic changes in the latent manifold, allowing controllable face variation.
 
-### 🔹 Latent Morphing Dataset
+### Latent Morphing Dataset
 - Two images are randomly selected from the 6000-identity subset.  
 - Their latents are **morphed/interpolated** using methods inspired by *DiffMorpher*, producing seamless identity transitions.  
 
