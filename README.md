@@ -40,11 +40,12 @@ This subset serves as the input for all generated datasets.
 
 ## Citation 
 
-@inproceedings{fan2025diffusion,
-  title     = {Diffusion-Based DeepFake Generation via Image Editing and Image Morphing},
-  author    = {Fan, Liyue and Roberson, Joseph},
-  booktitle = {Proceedings of the 7th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (IEEE TPS 2025)},
-  year      = {2025},
-  note      = {to appear}
+```bibtex
+@inproceedings{kim2022diffface,
+  title = {DiffFace: Diffusion-based Face Swapping with Facial Guidance},
+  author = {K. Kim, Y. Kim, S. Cho, J. Seo, J. Nam, K. Lee, S. Kim, K. Lee},
+  journal = {arXiv},
+  year = {2022}
 }
+```
 
