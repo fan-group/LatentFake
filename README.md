@@ -41,7 +41,7 @@ This subset serves as the input for all generated datasets.
 ## Citation 
 
 ```bibtex
-@inproceedings{kim2022diffface,
+@inproceedings{fan2025latentfake,
   title = {DiffFace: Diffusion-based Face Swapping with Facial Guidance},
   author = {K. Kim, Y. Kim, S. Cho, J. Seo, J. Nam, K. Lee, S. Kim, K. Lee},
   journal = {arXiv},
