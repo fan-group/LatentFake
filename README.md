@@ -1,4 +1,4 @@
-# LatentFake: Diffusion-based Synthetic Face Datasets
+# LatentFake: Diffusion-based Synthetic Face Images
 
 Official repository for "Diffusion-Based Face Generation via Image Editing and Image Morphing" presented at the 7th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications.
 
