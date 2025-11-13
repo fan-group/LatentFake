@@ -8,26 +8,19 @@ Official repository for "Diffusion-Based Face Generation via Image Editing and I
 
 We present two sets of synthetic face datasets by image **editing** [1] and **morphing**[2] using diffusion models. 
 
-These datasets are designed to analyze latent-space manipulation, face identity consistency, and privacy–utility trade-offs in diffusion-based forgery generation.
-
 ---
 
-## Dataset Source
+## Description
 
 We take a **unique-identity 6000-image subset** from the **Multimodal CelebA-HQ** dataset as in [3]. This subset serves as the input for all generated datasets.
 
----
 
-## Dataset Types
+### Image Editing Dataset
+- For each input image, we calculate **two local basis vectors**.   Two output images per basis vector are generated, i.e., along positive and negative directions.  
 
-### Latent Editing Dataset
-- For each input image, we calculate **two local basis vectors** in the diffusion latent space.  
-- **Two output images per basis vector** are generated, resulting in four edited images per original identity.  
-- These edits reveal directional semantic changes in the latent manifold, allowing controllable face variation.
 
-### Latent Morphing Dataset
-- Two images are randomly selected from the 6000-identity subset.  
-- Their latents are **morphed/interpolated** using methods inspired by *DiffMorpher*, producing seamless identity transitions.  
+### Image Morphing Dataset
+- A pair of images with different identities are sampled from the 6000 source image subset.  14 intermediate interpolations are generated to produce smooth transitions.  
 
 ---
 
