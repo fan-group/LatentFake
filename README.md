@@ -12,15 +12,15 @@ We present two sets of synthetic face datasets by image **editing** [1] and **mo
 
 ## Description
 
-We take a **unique-identity 6000-image subset** from the **Multimodal CelebA-HQ** dataset as in [3]. This subset serves as the input for all generated datasets.
+We take a unique-identity **6000-image subset** from the **Multimodal CelebA-HQ** dataset as in [3]. This subset serves as the source/input for all generated datasets.
 
 
 ### Image Editing Dataset
-- For each input image, we calculate **two local basis vectors**.   Two output images per basis vector are generated, i.e., along positive and negative directions.  
+- For each input image, we compute **two local basis vectors**.   Two output images per basis vector are generated, i.e., along positive and negative directions.  
 
 
 ### Image Morphing Dataset
-- A pair of images with different identities are sampled from the 6000 source image subset.  14 intermediate interpolations are generated to produce smooth transitions.  
+- A pair of images with different identities are sampled from the 6000 source image subset.   Intermediate interpolations are generated to produce smooth transitions.  
 
 ---
 
