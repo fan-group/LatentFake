@@ -1,6 +1,6 @@
 # LatentFake: Diffusion-based Synthetic Face Images
 
-Official repository for "Diffusion-Based Face Generation via Image Editing and Image Morphing" presented at the 7th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications.
+Official repository for [Diffusion-Based Face Generation via Image Editing and Image Morphing](https://ieeexplore.ieee.org/abstract/document/11410344) presented at the 7th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications.
 
 ---
 
