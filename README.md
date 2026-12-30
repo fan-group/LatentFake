@@ -26,6 +26,8 @@ We take a unique-identity **6000-image subset** from the **Multimodal CelebA-HQ*
 
 ## Citation 
 
+If you find this repo or our findings useful in your work, please consider citing our paper:
+
 ```bibtex
 @inproceedings{fan2025latentfake,
   title     = {Diffusion-Based Face Generation via Image Editing and Image Morphing},
